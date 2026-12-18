@@ -10,14 +10,14 @@ Melody is also a custom, music-themed character Slack bot that was built for Hac
 
 ## Features
 - **Channel Welcome Greeter:** Melody is always watching out for new friends and audience members. She always automatically greets people when they join the divine-orchestra channel on Slack. 
-- **Conversational Messages: ** She's always listening for her name "Melody". When "Melody" is sent in a text along with one of these questions below, a randomly chosen phrase is used to respond.
+- **Conversational Messages: ** She's always listening for her name "Melody". When "Melody" is sent in a text along with one of the questions below, a randomly chosen phrase is used to respond.
   - *"Hello"* — Introduces herself with various musical greetings.
   - *"How are you"* — Gives a random mood/status update.
   - *"What time is it"* — Replies with a classic watch joke.
 - **Slash Commands:**
   - `/approach` — Shares a third-person narration of you approaching Melody.
-  - `/perform` — Sends a random playful phrase, which includes a random song. 
-  - `/compose` — Sends a different list of random playful phrases, which includes a random song, but these songs are a little different. 
+  - `/perform` — Sends a random playful phrase and a cool music disc image, which includes a random song. 
+  - `/compose` — Sends a different list of random playful phrases and the same cool music disc image, which includes a random song, but these songs are a little different. 
 - **Auto Reactions:**
   - Melody always reacts to her own messages with a piano emoji, like this: 🎹.
 
