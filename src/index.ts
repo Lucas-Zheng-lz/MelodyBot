@@ -115,7 +115,7 @@ const app = new App({
         },
         {
             "type": "image",
-            "image_url": 'joiejf',
+            "image_url": "https://raw.githubusercontent.com/Lucas-Zheng-lz/MelodyBot/refs/heads/main/Art%20Assets/MusicdsikMelody.png",
             "alt_text": "Melody is performing"
 		},
     ],
@@ -146,7 +146,7 @@ const app = new App({
         },
         {
             "type": "image",
-            "image_url": 'joiejf',
+            "image_url": "https://raw.githubusercontent.com/Lucas-Zheng-lz/MelodyBot/refs/heads/main/Art%20Assets/MusicdsikMelody.png",
             "alt_text": "Melody is performing"
 		},
     ],
