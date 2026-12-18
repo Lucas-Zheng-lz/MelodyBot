@@ -103,7 +103,23 @@ const app = new App({
         ];
 
         const randomreply = (replies[Math.floor(Math.random() * replies.length)]) ?? 'I am a string bruv!';
-        await respond(randomreply)
+        await respond({
+            text: randomreply,
+            blocks: [
+		{
+			"type": "section",
+			"text": {
+				"type": "mrkdwn",
+				"text": randomreply,
+			},
+        },
+        {
+            "type": "image",
+            "image_url": 'joiejf',
+            "alt_text": "Melody is performing"
+		},
+    ],
+        });
     });
 
     app.command('/compose', async ({ command, ack, respond}) => {
@@ -118,8 +134,23 @@ const app = new App({
         ];
 
         const randomreply = (replies[Math.floor(Math.random() * replies.length)]) ?? 'I am a string bruv!';
-        await respond(randomreply)
-        
+        await respond({
+            text: randomreply,
+            blocks: [
+		{
+			"type": "section",
+			"text": {
+				"type": "mrkdwn",
+				"text": randomreply,
+			},
+        },
+        {
+            "type": "image",
+            "image_url": 'joiejf',
+            "alt_text": "Melody is performing"
+		},
+    ],
+        });
     });
 
     
