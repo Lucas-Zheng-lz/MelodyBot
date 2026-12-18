@@ -36,4 +36,4 @@ Try Melody live in the Hack Club Slack channel:
 - **Framework:** [Slack Bolt (`@slack/bolt`)](https://slack.dev)
 - **Utilities:** `dotenv` (for environment variable management)
 - **Local Development / Tunneling:** `ngrok`
-Thank you to HackClub Nest for the Free Slack Bot Hosting!!!
+- Thank you to HackClub Nest for the Free Slack Bot Hosting!!!
