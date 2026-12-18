@@ -25,7 +25,7 @@ const app = new App({
         }
   });
 
-    app.message('Melody', async ({message, say, client}) => {
+    app.message(/melody!?/i, async ({message, say, client}) => {
         if (message.subtype !== undefined || !message.text) return;
             const text = message.text.toLowerCase();
 
@@ -85,14 +85,14 @@ const app = new App({
 
     });
 
-    app.command('/approach', async ({ command, ack, respond, client}) => {
-        await ack;
+    app.command('/approach', async ({ command, ack, respond}) => {
+        await ack();
 
         await respond(`You approach Melody cautiously. You instantly feel a sense of both fear and warmth, as her angelic aura envelopes you... `)
     });
 
     app.command('/perform', async ({ command, ack, respond}) => {
-        await ack;
+        await ack();
 
         const replies = [
             "Here's my <https://www.youtube.com/watch?v=zSPMR9UdKuI|finest piece>",
@@ -107,7 +107,7 @@ const app = new App({
     });
 
     app.command('/compose', async ({ command, ack, respond}) => {
-        await ack;
+        await ack();
 
         const replies = [
             "This might be one of my <https://www.youtube.com/watch?v=8qvcIb0Vyqs|finest pieces.>",
@@ -123,7 +123,7 @@ const app = new App({
     });
 
     
-    await app.start(process.env.port || 3000);
+    await app.start(process.env.PORT || 3000);
 
     app.logger.info('Your Slack Bot is Running');
 })();
