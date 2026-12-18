@@ -1,4 +1,5 @@
 <img width="1600" height="600" alt="HackClub Melody Banner" src="https://github.com/user-attachments/assets/f73fd7a2-a624-4cae-b77f-757697dface8" />
+
 # 🎹 Melody
 
 ## What Is It
