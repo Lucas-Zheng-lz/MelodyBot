@@ -116,6 +116,11 @@ const scores: Record<string, number> = {};
         await respond({
             text: randomreply,
             blocks: [
+        {
+            "type": "image",
+            "image_url": "https://raw.githubusercontent.com/Lucas-Zheng-lz/MelodyBot/refs/heads/main/Art%20Assets/MusicdsikMelody.png",
+            "alt_text": "Melody is performing"
+		},
 		{
 			"type": "section",
 			"text": {
@@ -123,11 +128,6 @@ const scores: Record<string, number> = {};
 				"text": randomreply,
 			},
         },
-        {
-            "type": "image",
-            "image_url": "https://raw.githubusercontent.com/Lucas-Zheng-lz/MelodyBot/refs/heads/main/Art%20Assets/MusicdsikMelody.png",
-            "alt_text": "Melody is performing"
-		},
     ],
         });
         const currentScore= (scores[command.user_id] ?? 0) + 1;
@@ -279,6 +279,11 @@ const scores: Record<string, number> = {};
             filename: "MelodyNewComposition.wav",
             title: "🎵 Enjoy Melody's Newly Created Work",
             blocks: [
+        {
+            "type": "image",
+            "image_url": "https://raw.githubusercontent.com/Lucas-Zheng-lz/MelodyBot/refs/heads/main/Art%20Assets/MusicdsikMelody.png",
+            "alt_text": "Melody is performing"
+		},
 		{
 			"type": "section",
 			"text": {
@@ -286,11 +291,6 @@ const scores: Record<string, number> = {};
 				"text": randomreply,
 			},
         },
-        {
-            "type": "image",
-            "image_url": "https://raw.githubusercontent.com/Lucas-Zheng-lz/MelodyBot/refs/heads/main/Art%20Assets/MusicdsikMelody.png",
-            "alt_text": "Melody is performing"
-		},
     ],
         });
         const currentScore= (scores[command.user_id] ?? 0) + 1;
