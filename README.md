@@ -16,13 +16,20 @@ Melody is also a custom, music-themed character Slack bot that was built for Hac
   - *"What time is it"* — Replies with a classic watch joke.
 - **Slash Commands:**
   - `/approach` — Shares a third-person narration of you approaching Melody.
-  - `/perform` — Sends a random playful phrase and a cool music disc image, which includes a random song. 
-  - `/compose` — Sends a different list of random playful phrases and the same cool music disc image, which includes a random song, but these songs are a little different. 
+  - `/perform` — Sends a random playful phrase and a cool music disc image, which includes a random song hyperlink. 
+  - `/compose` — Sends a different list of random playful phrases and the same cool music disc image, which includes a freshly generated song (yes, she composes songs). The composed song is randomly "piano" or "violin".
+  - `/top listeners` — Shows the leaderboard for who are Melody's top fans around the world.
+- **Listening Streaks**
+  - Melody mentions that you are on a listening streak every 10 listens, aka 10 `/perform`s or `/compose`s.
 - **Auto Reactions:**
   - Melody always reacts to her own messages with a piano emoji, like this: 🎹.
 
-## Her Profile Picture
-<img width="35%" alt="HackClub Melody Profile Picture" src="https://github.com/user-attachments/assets/2725688d-a5d1-41f7-950b-489f831ebbc8" />
+## Her Profile Picture and some art
+<p align="center">
+  <img width="48%" alt="HackClub Melody Profile Picture" src="https://github.com/user-attachments/assets/2725688d-a5d1-41f7-950b-489f831ebbc8" />
+
+  <img width="48%" alt="MusicdsikMelody" src="https://github.com/user-attachments/assets/04888c84-3980-4069-9435-6588f42987cb" />
+</p>
 
 I really enjoyed drawing this profile picture of Melody in Clip Studio Paint. However, it did take quite some time.
 
