@@ -180,7 +180,7 @@ const scores: Record<string, number> = {};
                     const fundamental = Math.sin(2 * Math.PI * freq * t);
                     const overtone = 0.3 * Math.sin(2 * Math.PI * (freq * 2) * t);
                     const sample = (fundamental + overtone) * attack *decay * 0.5;
-                    buffer.writeUint16LE(Math.floor(sample * 32767), 44 + (currentSample + i) * 2);
+                    buffer.writeInt16LE(Math.floor(sample * 32767), 44 + (currentSample + i) * 2);
                 }
                 currentSample += noteSamples;
             }
@@ -229,7 +229,7 @@ const scores: Record<string, number> = {};
                     let envelope = 1.0;
                     if (i < attackSamples) {
                         envelope = i / attackSamples;
-                    }   else if (i > noteSamples / releaseSamples) {
+                    }   else if (i > noteSamples - releaseSamples) {
                         envelope = (noteSamples - i) / releaseSamples;
                     }
 
@@ -246,7 +246,7 @@ const scores: Record<string, number> = {};
                     const sample = rawWave * envelope * 0.4;
 
                     
-                    buffer.writeUint16LE(Math.floor(sample * 32767), 44 + (currentSample + i) * 2);
+                    buffer.writeInt16LE(Math.floor(sample * 32767), 44 + (currentSample + i) * 2);
                 }
                 currentSample += noteSamples;
             }
@@ -255,10 +255,10 @@ const scores: Record<string, number> = {};
         }
 
         const replies = [
-            "This might become of my finest pieces.>",
-            "I can't belive I made this.>",
-            "I can't wait to perform this.>",
-            "It was a blast making this one.>",
+            "This might become of my finest pieces.",
+            "I can't belive I made this.",
+            "I can't wait to perform this.",
+            "It was a blast making this one.",
             "I want to keep creating>"
         ];
 
@@ -273,10 +273,10 @@ const scores: Record<string, number> = {};
         await say('Wait for 10 seconds, as I cook up a fresh melody just for you.')
         await new Promise((resolve) => setTimeout(resolve, 10000));
 
-        await client.filesUploadV2({
+        await client.files.uploadV2({
             channel_id: command.channel_id,
             file: melody,
-            filename: "Melody's New Compostion!",
+            filename: "MelodyNewComposition.wav",
             title: "🎵 Enjoy Melody's Newly Created Work",
             blocks: [
 		{
